@@ -1,0 +1,27 @@
+{
+  "searchPlaceholder": "Cari unit atau klien",
+  "count": "{{count}} unit dilacak",
+  "empty": "Tidak ada unit yang cocok",
+  "emptyHint": "Ubah kata kunci atau saringan status.",
+  "all": "Semua",
+  "map": {
+    "label": "Peta posisi unit",
+    "offline": "Peta butuh koneksi internet",
+    "offlineHint": "Data sewa di bawah tetap bisa dibaca. Area peta yang pernah dibuka akan muncul lagi saat online.",
+    "attribution": "© Kontributor OpenStreetMap",
+    "retry": "Muat ulang peta"
+  },
+  "info": {
+    "title": "Info Sewa",
+    "client": "Klien",
+    "driver": "Sopir",
+    "unit": "Unit",
+    "period": "Periode",
+    "tripTime": "Waktu tempuh",
+    "distance": "Jarak tempuh",
+    "message": "Kirim Pesan"
+  },
+  "list": {
+    "title": "Semua Unit"
+  }
+}

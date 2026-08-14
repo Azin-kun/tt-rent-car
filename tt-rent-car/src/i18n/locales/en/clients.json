@@ -1,0 +1,48 @@
+{
+  "searchPlaceholder": "Search name, email, or phone",
+  "count": "{{count}} clients",
+  "empty": "No clients match",
+  "emptyHint": "Try a different search term.",
+  "addClient": "Add Client",
+  "points": "{{count}} points",
+  "detail": {
+    "title": "Client Details",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "documents": "Documents",
+    "points": "Points",
+    "history": "Booking History",
+    "historyEmpty": "No bookings yet",
+    "historyCount": "{{count}} bookings"
+  },
+  "form": {
+    "addTitle": "New Client",
+    "editTitle": "Edit Client",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "submit": "Save Client",
+    "created": "{{name}} saved",
+    "updated": "{{name}} updated",
+    "deleted": "{{name}} deleted",
+    "documents": "Legal documents",
+    "addDocument": "Add document",
+    "removeDocument": "Remove document",
+    "documentsHint": "At least one identity document is required."
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "emailInvalid": "Invalid email format",
+    "phoneRequired": "Phone number is required",
+    "addressRequired": "Address is required",
+    "documentsRequired": "Add at least one document",
+    "documentNumberRequired": "Document number is required"
+  },
+  "deleteConfirm": {
+    "title": "Delete Client",
+    "warning": "This client's booking history stays intact."
+  }
+}

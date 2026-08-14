@@ -1,0 +1,52 @@
+{
+  "greeting": {
+    "morning": "Selamat pagi",
+    "afternoon": "Selamat siang",
+    "evening": "Selamat malam"
+  },
+  "kpi": {
+    "revenue": "Pendapatan",
+    "newBookings": "Booking Baru",
+    "rentedUnits": "Unit Disewa",
+    "availableUnits": "Unit Tersedia",
+    "fromLastMonth": "dari bulan lalu",
+    "unitSuffix": "unit"
+  },
+  "section": {
+    "earnings": "Ringkasan Pendapatan",
+    "rentStatus": "Status Sewa",
+    "bookingsOverview": "Grafik Booking",
+    "availability": "Cek Ketersediaan",
+    "carTypes": "Tipe Mobil",
+    "recentBookings": "Booking Terbaru",
+    "reminders": "Pengingat",
+    "activity": "Aktivitas Terbaru"
+  },
+  "period": {
+    "months3": "3 bulan",
+    "months6": "6 bulan",
+    "months8": "8 bulan",
+    "months12": "12 bulan"
+  },
+  "availability": {
+    "carType": "Tipe mobil",
+    "anyType": "Semua tipe",
+    "date": "Tanggal",
+    "time": "Jam",
+    "result": "{{count}} unit tersedia",
+    "resultEmpty": "Tidak ada unit tersedia",
+    "resultHint": "Dari {{total}} unit bertipe ini"
+  },
+  "carTypes": {
+    "share": "Porsi armada"
+  },
+  "bookingsOverview": {
+    "busiest": "Bulan tersibuk"
+  },
+  "activity": {
+    "empty": "Belum ada aktivitas hari ini"
+  },
+  "reminders": {
+    "empty": "Tidak ada pengingat"
+  }
+}

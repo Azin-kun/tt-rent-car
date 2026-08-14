@@ -1,0 +1,32 @@
+{
+  "language": {
+    "title": "Language",
+    "subtitle": "Interface language"
+  },
+  "currency": {
+    "title": "Currency",
+    "subtitle": "Amount format",
+    "value": "Rupiah (IDR)",
+    "hint": "Formatting follows the selected language"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Service and due-date reminders",
+    "toggle": "Enable notifications",
+    "on": "Notifications on",
+    "off": "Notifications off"
+  },
+  "data": {
+    "title": "Sample Data",
+    "subtitle": "This app runs on sample data",
+    "reset": "Reset Data",
+    "confirmTitle": "Reset Data",
+    "confirmBody": "Every change you made — bookings, clients, expenses — will be discarded and replaced with sample data.",
+    "done": "Sample data restored"
+  },
+  "about": {
+    "title": "About",
+    "version": "Version",
+    "product": "TT Rent Car"
+  }
+}

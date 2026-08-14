@@ -1,0 +1,43 @@
+{
+  "searchPlaceholder": "Cari transaksi",
+  "count": "{{count}} transaksi",
+  "empty": "Tidak ada transaksi yang cocok",
+  "emptyHint": "Ubah kata kunci atau saringan kategori.",
+  "all": "Semua",
+  "addExpense": "Tambah Pengeluaran",
+  "summary": {
+    "balance": "Saldo",
+    "income": "Pemasukan",
+    "expense": "Pengeluaran",
+    "hint": "Dari invoice lunas dikurangi pengeluaran"
+  },
+  "cashflow": {
+    "title": "Arus Kas",
+    "income": "Pemasukan",
+    "expense": "Pengeluaran"
+  },
+  "breakdown": {
+    "title": "Rincian Pengeluaran",
+    "total": "Total"
+  },
+  "transactions": {
+    "title": "Transaksi Terbaru",
+    "quantity": "{{count}} item"
+  },
+  "form": {
+    "title": "Pengeluaran Baru",
+    "titleField": "Jenis pengeluaran",
+    "category": "Kategori",
+    "quantity": "Jumlah",
+    "amount": "Nominal (Rp)",
+    "date": "Tanggal",
+    "submit": "Simpan Pengeluaran",
+    "created": "Pengeluaran tersimpan"
+  },
+  "validation": {
+    "titleRequired": "Pilih jenis pengeluaran",
+    "amountMin": "Nominal harus lebih dari 0",
+    "quantityMin": "Jumlah minimal 1",
+    "dateRequired": "Tanggal wajib diisi"
+  }
+}

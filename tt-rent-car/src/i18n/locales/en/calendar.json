@@ -1,0 +1,33 @@
+{
+  "today": "Today",
+  "prevWeek": "Previous week",
+  "nextWeek": "Next week",
+  "tab": {
+    "all": "All",
+    "pickup": "Pickup",
+    "return": "Return"
+  },
+  "event": {
+    "pickup": "Handover",
+    "return": "Return"
+  },
+  "agenda": {
+    "empty": "Nothing scheduled",
+    "emptyHint": "Pick another date or change the filter.",
+    "count": "{{count}} scheduled"
+  },
+  "detail": {
+    "title": "Schedule Details",
+    "client": "Client",
+    "unit": "Unit",
+    "driver": "Driver",
+    "period": "Rental period",
+    "time": "Time",
+    "amount": "Amount",
+    "openUnit": "View Unit"
+  },
+  "legend": {
+    "pickup": "Handover",
+    "return": "Return"
+  }
+}

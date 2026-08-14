@@ -1,0 +1,27 @@
+{
+  "searchPlaceholder": "Search unit or client",
+  "count": "{{count}} units tracked",
+  "empty": "No units match",
+  "emptyHint": "Change the search term or status filter.",
+  "all": "All",
+  "map": {
+    "label": "Unit position map",
+    "offline": "The map needs an internet connection",
+    "offlineHint": "Rental details below stay readable. Map areas you have opened before will show again once online.",
+    "attribution": "© OpenStreetMap contributors",
+    "retry": "Reload map"
+  },
+  "info": {
+    "title": "Rent Info",
+    "client": "Client",
+    "driver": "Driver",
+    "unit": "Unit",
+    "period": "Period",
+    "tripTime": "Trip time",
+    "distance": "Distance",
+    "message": "Send Message"
+  },
+  "list": {
+    "title": "All Units"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "searchPlaceholder": "Search client or message",
+  "count": "{{count}} conversations",
+  "empty": "No conversations match",
+  "emptyHint": "Try a different search term.",
+  "unread": "{{count}} unread",
+  "chat": {
+    "notFound": "Conversation not found",
+    "placeholder": "Write a message…",
+    "send": "Send",
+    "empty": "No messages yet"
+  }
+}

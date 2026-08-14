@@ -1,0 +1,129 @@
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior-y: none;
+  }
+
+  /* Angka rata di kolom harga/tabel. */
+  :is(h1, h2, h3, td, th, .num) {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* JANGAN gabungkan utility safe-* dengan p-* / px-* / py-* di elemen yang sama:
+   keduanya menulis properti padding yang sama dan safe-* (0px di layar tanpa notch)
+   akan menimpa padding desain. Untuk elemen yang butuh keduanya, pakai `gutter`
+   atau `gutter-lg` di bawah. */
+@utility safe-t {
+  padding-top: env(safe-area-inset-top);
+}
+@utility safe-b {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+@utility safe-x {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Gutter layar 16px (blueprint §3.7) + safe area, dalam satu deklarasi. */
+@utility gutter {
+  padding-inline: calc(1rem + env(safe-area-inset-left)) calc(1rem + env(safe-area-inset-right));
+}
+
+/* Gutter longgar 24px — kartu auth dan sheet penuh. */
+@utility gutter-lg {
+  padding-inline: calc(1.5rem + env(safe-area-inset-left)) calc(1.5rem + env(safe-area-inset-right));
+}
+
+/* Kontrol bawaan Leaflet dibuat untuk mouse desktop: tombol zoom 30px dan
+   tautan atribusi 14px, dua-duanya di bawah ambang target sentuh.
+   Sengaja di luar `@layer`: CSS Leaflet dimuat tanpa layer, dan aturan tanpa
+   layer selalu menang atas aturan berlapis. Selektor dua kelas dipakai supaya
+   spesifisitasnya juga lebih tinggi, jadi tidak bergantung urutan muat. */
+/* Tiga kelas: aturan Leaflet sendiri sudah `.leaflet-touch .leaflet-bar a`
+   (dua kelas), jadi dua kelas hanya seri dan kalah oleh urutan muat. */
+.leaflet-container.leaflet-touch .leaflet-control-zoom a {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+}
+
+.leaflet-container .leaflet-control-attribution {
+  padding: 6px 8px;
+  line-height: 1.5;
+}
+
+/* Kebalikan `gutter` — menarik elemen sampai tepi layar (peta, carousel penuh). */
+@utility bleed {
+  margin-inline: calc(-1rem - env(safe-area-inset-left)) calc(-1rem - env(safe-area-inset-right));
+}
+
+/* Padding bawah 16px + safe area, untuk elemen fixed yang juga butuh jarak desain. */
+@utility pb-safe-4 {
+  padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+}
+
+/* Scroll horizontal tanpa scrollbar — dipakai chip filter & kartu carousel. */
+@utility scroll-x {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Target sentuh minimum 44px (blueprint §3.8). */
+@utility tap {
+  min-width: 44px;
+  min-height: 44px;
+}

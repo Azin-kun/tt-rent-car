@@ -1,0 +1,70 @@
+{
+  "searchPlaceholder": "Search code, client, or unit",
+  "count": "{{count}} bookings",
+  "empty": "No bookings match",
+  "emptyHint": "Change the search term or reset the filters.",
+  "addBooking": "Add Booking",
+  "kpi": {
+    "upcoming": "Upcoming",
+    "pending": "Awaiting Payment",
+    "cancelled": "Cancelled",
+    "completed": "Completed"
+  },
+  "chart": {
+    "title": "Returned vs Cancelled"
+  },
+  "filter": {
+    "title": "Filter Bookings",
+    "type": "Car type",
+    "payment": "Payment status",
+    "sort": "Sort by",
+    "reset": "Reset",
+    "apply": "Apply",
+    "all": "All"
+  },
+  "sort": {
+    "newest": "Newest",
+    "oldest": "Oldest",
+    "amountDesc": "Highest value",
+    "amountAsc": "Lowest value"
+  },
+  "form": {
+    "title": "New Booking",
+    "client": "Client",
+    "unit": "Unit",
+    "startDate": "Start date",
+    "days": "Duration (days)",
+    "driver": "Driver",
+    "noDriver": "No driver (self-drive)",
+    "total": "Total cost",
+    "totalHint": "{{price}} × {{days}} days",
+    "submit": "Save Booking",
+    "created": "Booking {{code}} saved",
+    "selectClient": "Select a client",
+    "selectUnit": "Select a unit",
+    "pickupTime": "Pickup time"
+  },
+  "validation": {
+    "clientRequired": "Pick a client first",
+    "unitRequired": "Pick a unit first",
+    "dateRequired": "Start date is required",
+    "daysMin": "Minimum duration is 1 day",
+    "daysMax": "Maximum duration is 60 days",
+    "timeRequired": "Pickup time is required"
+  },
+  "detail": {
+    "title": "Booking Details",
+    "client": "Client",
+    "unit": "Unit",
+    "driver": "Driver",
+    "period": "Period",
+    "duration": "Duration",
+    "amount": "Amount",
+    "bookedOn": "Booked on",
+    "markPaid": "Mark as Paid",
+    "cancelBooking": "Cancel Booking",
+    "paidToast": "{{code}} marked as paid",
+    "cancelledToast": "{{code}} cancelled",
+    "days": "{{count}} days"
+  }
+}

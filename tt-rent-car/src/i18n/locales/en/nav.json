@@ -1,0 +1,16 @@
+{
+  "dashboard": "Dashboard",
+  "bookings": "Bookings",
+  "units": "Units",
+  "unitDetails": "Unit Details",
+  "calendar": "Calendar",
+  "more": "More",
+  "clients": "Clients",
+  "drivers": "Drivers",
+  "financials": "Financials",
+  "payments": "Payments",
+  "expenses": "Expenses",
+  "tracking": "Tracking",
+  "messages": "Messages",
+  "settings": "Settings"
+}

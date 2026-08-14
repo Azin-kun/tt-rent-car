@@ -1,0 +1,33 @@
+{
+  "today": "Hari ini",
+  "prevWeek": "Minggu sebelumnya",
+  "nextWeek": "Minggu berikutnya",
+  "tab": {
+    "all": "Semua",
+    "pickup": "Pickup",
+    "return": "Return"
+  },
+  "event": {
+    "pickup": "Serah unit",
+    "return": "Pengembalian"
+  },
+  "agenda": {
+    "empty": "Tidak ada jadwal",
+    "emptyHint": "Pilih tanggal lain atau ubah saringan.",
+    "count": "{{count}} jadwal"
+  },
+  "detail": {
+    "title": "Detail Jadwal",
+    "client": "Klien",
+    "unit": "Unit",
+    "driver": "Sopir",
+    "period": "Periode sewa",
+    "time": "Jam",
+    "amount": "Nilai",
+    "openUnit": "Lihat Unit"
+  },
+  "legend": {
+    "pickup": "Serah unit",
+    "return": "Pengembalian"
+  }
+}

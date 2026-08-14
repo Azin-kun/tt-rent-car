@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+
+/* base.css wajib di-import dari sini, bukan dari main.tsx: direktif @utility
+   dan @layer hanya diproses Tailwind kalau berada di entry CSS yang sama. */
+@import './base.css';
+
+/* ------------------------------------------------------------------
+   TT Rent Car — token desain
+   Sumber: blueprint.md §3. Jangan tulis hex langsung di komponen.
+   Palet bawaan Tailwind sengaja di-reset (--color-*: initial) supaya
+   `bg-blue-500` dsb. tidak bisa dipakai tanpa sengaja.
+------------------------------------------------------------------- */
+
+@theme {
+  --color-*: initial;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* --- maroon (Deep Marble Red) --- */
+  --color-maroon-50: #fdf3f3;
+  --color-maroon-100: #fae3e3;
+  --color-maroon-200: #f3c7c7;
+  --color-maroon-300: #e79e9e;
+  --color-maroon-400: #d46f6f;
+  --color-maroon-500: #b93f3f;
+  --color-maroon-600: #9c2020;
+  --color-maroon-700: #7b0e0e; /* base */
+  --color-maroon-800: #630c0c;
+  --color-maroon-900: #4a0909;
+  --color-maroon-950: #2c0505;
+
+  /* --- graphite (Graphite Black) --- */
+  --color-graphite-50: #f6f6f6;
+  --color-graphite-100: #ededed;
+  --color-graphite-200: #dcdcdc;
+  --color-graphite-300: #bdbdbd;
+  --color-graphite-400: #989898;
+  --color-graphite-500: #7c7c7c;
+  --color-graphite-600: #656565;
+  --color-graphite-700: #525252;
+  --color-graphite-800: #3a3a3a;
+  --color-graphite-900: #1a1a1a; /* base */
+  --color-graphite-950: #0f0f0f;
+
+  /* --- gold (Antique Gold) --- */
+  --color-gold-50: #fbf9f4;
+  --color-gold-100: #f6f1e6;
+  --color-gold-200: #ede4ce;
+  --color-gold-300: #e1d2ae;
+  --color-gold-400: #cdba8d; /* base */
+  --color-gold-500: #bca36c;
+  --color-gold-600: #a88c54;
+  --color-gold-700: #8b7145;
+  --color-gold-800: #715c3c;
+  --color-gold-900: #5d4c34;
+
+  /* --- slate (Cool Slate Gray) --- */
+  --color-slate-50: #f7f7f7;
+  --color-slate-100: #f0f0f0;
+  --color-slate-200: #e3e3e3;
+  --color-slate-300: #cfcfcf;
+  --color-slate-400: #a3a3a3;
+  --color-slate-500: #6d6d6d; /* base */
+  --color-slate-600: #5c5c5c;
+  --color-slate-700: #4a4a4a;
+  --color-slate-800: #3d3d3d;
+  --color-slate-900: #2e2e2e;
+
+  /* --- semantik --- */
+  --color-primary: var(--color-maroon-700);
+  --color-primary-hover: var(--color-maroon-800);
+  --color-primary-soft: var(--color-maroon-50);
+  --color-accent: var(--color-gold-400);
+  --color-accent-soft: var(--color-gold-100);
+  --color-ink: var(--color-graphite-900);
+  --color-ink-soft: var(--color-graphite-700);
+  --color-muted: var(--color-slate-500);
+  --color-surface: #ffffff;
+  --color-canvas: #faf8f5;
+  --color-border: #ede9e2;
+  --color-border-strong: var(--color-slate-200);
+
+  /* --- tipografi --- */
+  --font-sans:
+    'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-display: 1.75rem;
+  --text-display--line-height: 2.125rem;
+  --text-display--font-weight: 700;
+  --text-h1: 1.375rem;
+  --text-h1--line-height: 1.75rem;
+  --text-h1--font-weight: 600;
+  --text-h2: 1.125rem;
+  --text-h2--line-height: 1.5rem;
+  --text-h2--font-weight: 600;
+  --text-h3: 1rem;
+  --text-h3--line-height: 1.375rem;
+  --text-h3--font-weight: 600;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.375rem;
+  --text-body-sm: 0.8125rem;
+  --text-body-sm--line-height: 1.125rem;
+  --text-caption: 0.6875rem;
+  --text-caption--line-height: 1rem;
+  --text-caption--font-weight: 500;
+  --text-caption--letter-spacing: 0.04em;
+
+  /* --- bentuk & elevasi --- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --shadow-sm: 0 1px 2px rgb(26 26 26 / 0.04);
+  --shadow-md:
+    0 1px 2px rgb(26 26 26 / 0.04), 0 8px 24px rgb(26 26 26 / 0.06);
+  --shadow-sheet: 0 -8px 32px rgb(26 26 26 / 0.12);
+}
+
+/* Seri chart — urutan tetap, blueprint §3.5. Dibaca oleh src/components/charts.
+   Urutan ini hasil validator dataviz, bukan selera: menyilang keluarga warna
+   (maroon → emas → netral) supaya pasangan bersebelahan tetap terbedakan.
+   Worst adjacent ΔE 16,7 (penglihatan normal) dan 16,2 (deutan) — keduanya lolos.
+   Menukar urutannya merusak keterbacaan: urutan lama maroon→graphite→emas→slate
+   jatuh ke ΔE 2,4 pada protanopia. */
+:root {
+  --chart-1: var(--color-maroon-700);
+  --chart-2: var(--color-gold-400);
+  --chart-3: var(--color-graphite-900);
+  --chart-4: var(--color-maroon-300);
+  --chart-5: var(--color-gold-700);
+  --chart-6: var(--color-slate-400);
+}

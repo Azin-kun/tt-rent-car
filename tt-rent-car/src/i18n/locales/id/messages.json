@@ -1,0 +1,13 @@
+{
+  "searchPlaceholder": "Cari klien atau isi pesan",
+  "count": "{{count}} percakapan",
+  "empty": "Tidak ada percakapan yang cocok",
+  "emptyHint": "Ubah kata kunci pencarian.",
+  "unread": "{{count}} belum dibaca",
+  "chat": {
+    "notFound": "Percakapan tidak ditemukan",
+    "placeholder": "Tulis pesan…",
+    "send": "Kirim",
+    "empty": "Belum ada pesan"
+  }
+}

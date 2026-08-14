@@ -1,0 +1,43 @@
+{
+  "searchPlaceholder": "Search transactions",
+  "count": "{{count}} transactions",
+  "empty": "No transactions match",
+  "emptyHint": "Change the search term or category filter.",
+  "all": "All",
+  "addExpense": "Add Expense",
+  "summary": {
+    "balance": "Balance",
+    "income": "Income",
+    "expense": "Expenses",
+    "hint": "Paid invoices minus expenses"
+  },
+  "cashflow": {
+    "title": "Cashflow",
+    "income": "Income",
+    "expense": "Expenses"
+  },
+  "breakdown": {
+    "title": "Expense Breakdown",
+    "total": "Total"
+  },
+  "transactions": {
+    "title": "Recent Transactions",
+    "quantity": "{{count}} items"
+  },
+  "form": {
+    "title": "New Expense",
+    "titleField": "Expense type",
+    "category": "Category",
+    "quantity": "Quantity",
+    "amount": "Amount (IDR)",
+    "date": "Date",
+    "submit": "Save Expense",
+    "created": "Expense saved"
+  },
+  "validation": {
+    "titleRequired": "Pick an expense type",
+    "amountMin": "Amount must be greater than 0",
+    "quantityMin": "Minimum quantity is 1",
+    "dateRequired": "Date is required"
+  }
+}

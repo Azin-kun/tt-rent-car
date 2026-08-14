@@ -1,0 +1,32 @@
+{
+  "language": {
+    "title": "Bahasa",
+    "subtitle": "Bahasa antarmuka"
+  },
+  "currency": {
+    "title": "Mata Uang",
+    "subtitle": "Format nominal",
+    "value": "Rupiah (IDR)",
+    "hint": "Format mengikuti bahasa yang dipilih"
+  },
+  "notifications": {
+    "title": "Notifikasi",
+    "subtitle": "Pengingat servis dan jatuh tempo",
+    "toggle": "Aktifkan notifikasi",
+    "on": "Notifikasi aktif",
+    "off": "Notifikasi nonaktif"
+  },
+  "data": {
+    "title": "Data Contoh",
+    "subtitle": "Aplikasi ini berjalan di atas data contoh",
+    "reset": "Atur Ulang Data",
+    "confirmTitle": "Atur Ulang Data",
+    "confirmBody": "Semua perubahan yang Anda buat — booking, klien, pengeluaran — akan dibuang dan diganti data contoh.",
+    "done": "Data contoh dikembalikan"
+  },
+  "about": {
+    "title": "Tentang",
+    "version": "Versi",
+    "product": "TT Rent Car"
+  }
+}

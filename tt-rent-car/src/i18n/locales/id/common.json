@@ -1,0 +1,162 @@
+{
+  "app": {
+    "name": "TT Rent Car",
+    "tagline": "Manajemen rental mobil"
+  },
+  "action": {
+    "add": "Tambah",
+    "edit": "Ubah",
+    "delete": "Hapus",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "search": "Cari",
+    "filter": "Filter",
+    "sort": "Urutkan",
+    "viewAll": "Lihat semua",
+    "loadMore": "Muat lebih banyak",
+    "back": "Kembali",
+    "check": "Cek",
+    "select": "Pilih",
+    "sendMessage": "Kirim Pesan",
+    "download": "Unduh",
+    "logout": "Keluar"
+  },
+  "state": {
+    "loading": "Memuat…",
+    "empty": "Belum ada data",
+    "emptyHint": "Data akan muncul di sini setelah ditambahkan.",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba lagi",
+    "offline": "Tidak ada koneksi internet"
+  },
+  "status": {
+    "available": "Tersedia",
+    "unavailable": "Tidak Tersedia",
+    "maintenance": "Perawatan",
+    "upcoming": "Akan Datang",
+    "ongoing": "Berjalan",
+    "returned": "Kembali",
+    "cancelled": "Batal",
+    "paid": "Lunas",
+    "pending": "Menunggu",
+    "overdue": "Terlambat",
+    "completed": "Selesai",
+    "awaiting": "Menunggu",
+    "onDuty": "Bertugas",
+    "sickLeave": "Sakit",
+    "halfDayLeave": "Setengah Hari",
+    "off": "Libur",
+    "onTrip": "Sedang Jalan"
+  },
+  "unit": {
+    "perDay": "/hari",
+    "seats": "{{count}} kursi",
+    "stock": "{{count}} unit",
+    "type": {
+      "sedan": "Sedan",
+      "suv": "SUV",
+      "hatchback": "Hatchback",
+      "mpv": "MPV",
+      "pickup": "Pikap"
+    },
+    "transmission": {
+      "automatic": "Otomatis",
+      "manual": "Manual"
+    },
+    "fuel": {
+      "petrol": "Bensin",
+      "diesel": "Diesel",
+      "hybrid": "Hibrida",
+      "electric": "Listrik"
+    },
+    "spec": {
+      "transmission": "Transmisi",
+      "capacity": "Kapasitas",
+      "range": "Jarak tempuh",
+      "fuel": "Bahan bakar",
+      "topSpeed": "Kecepatan puncak",
+      "acceleration": "Akselerasi",
+      "plate": "Nomor polisi"
+    },
+    "measure": {
+      "km": "{{value}} km",
+      "kmh": "{{value}} km/jam",
+      "accel": "{{value}} dtk (0–100)"
+    },
+    "about": {
+      "sedan": "Sedan yang nyaman untuk perjalanan kota dan luar kota, kabin senyap dan irit bahan bakar.",
+      "suv": "SUV bertenaga dengan ground clearance tinggi, cocok untuk jalan menanjak dan perjalanan keluarga.",
+      "hatchback": "Mobil ringkas yang lincah di kemacetan dan mudah diparkir di ruang sempit.",
+      "mpv": "MPV lapang tujuh penumpang, pilihan utama untuk keluarga dan antar-jemput rombongan.",
+      "pickup": "Pikap tangguh dengan bak terbuka, andal untuk angkutan barang dan medan berat."
+    },
+    "feature": {
+      "ac": "Pendingin udara",
+      "bluetooth": "Koneksi Bluetooth",
+      "usbCharging": "Port pengisian USB",
+      "powerWindows": "Power window dan central lock",
+      "backupCamera": "Kamera mundur",
+      "keylessEntry": "Keyless entry",
+      "audioSystem": "Sistem audio",
+      "cruiseControl": "Cruise control",
+      "spaciousTrunk": "Bagasi lapang",
+      "safetyPackage": "Paket keselamatan (peringatan lajur, rem darurat otomatis)"
+    }
+  },
+  "document": {
+    "ktp": "KTP",
+    "sim": "SIM",
+    "other": "Dokumen lain",
+    "passport": "Paspor",
+    "number": "Nomor dokumen",
+    "select": "Jenis dokumen"
+  },
+  "expense": {
+    "category": {
+      "maintenance": "Perawatan Kendaraan",
+      "salary": "Gaji Staf",
+      "fuel": "Bahan Bakar",
+      "insurance": "Asuransi",
+      "supplies": "Perlengkapan Kantor",
+      "marketing": "Pemasaran"
+    },
+    "title": {
+      "oilChange": "Ganti oli",
+      "tireReplacement": "Ganti ban",
+      "periodicService": "Servis berkala",
+      "brakeRepair": "Perbaikan rem",
+      "driverSalary": "Gaji sopir",
+      "staffSalary": "Gaji staf kantor",
+      "fuelPurchase": "Pembelian bahan bakar",
+      "tollAndParking": "Tol dan parkir",
+      "insurancePremium": "Premi asuransi",
+      "roadTax": "Pajak kendaraan",
+      "officeSupplies": "Alat tulis kantor",
+      "cleaningSupplies": "Perlengkapan kebersihan",
+      "softwareSubscription": "Langganan perangkat lunak",
+      "onlineAds": "Iklan daring",
+      "printedBrochure": "Cetak brosur"
+    }
+  },
+  "reminder": {
+    "maintenance": "Servis terjadwal untuk {{unit}}",
+    "return": "Pengembalian unit {{unit}}",
+    "payment": "Tagihan jatuh tempo untuk {{unit}}",
+    "inspection": "Pemeriksaan berkala {{unit}}"
+  },
+  "activity": {
+    "bookingCompleted": "{{client}} menyelesaikan sewa {{unit}}",
+    "paymentPending": "Pembayaran {{client}} untuk {{unit}} belum lunas",
+    "rentalStarted": "{{client}} memulai sewa {{unit}}",
+    "unitReturned": "{{client}} mengembalikan {{unit}}"
+  },
+  "time": {
+    "today": "Hari ini",
+    "yesterday": "Kemarin"
+  },
+  "lang": {
+    "label": "Bahasa",
+    "id": "Indonesia",
+    "en": "English"
+  }
+}

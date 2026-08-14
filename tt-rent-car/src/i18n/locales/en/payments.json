@@ -1,0 +1,31 @@
+{
+  "searchPlaceholder": "Search invoice code, client, or unit",
+  "count": "{{count}} invoices",
+  "empty": "No invoices match",
+  "emptyHint": "Change the search term or status filter.",
+  "all": "All",
+  "createInvoice": "Create Invoice",
+  "kpi": {
+    "completed": "Completed",
+    "awaiting": "Awaiting",
+    "overdue": "Overdue",
+    "invoiceCount": "{{count}} invoices"
+  },
+  "row": {
+    "rate": "{{rate}} × {{days}} days",
+    "due": "Due {{date}}"
+  },
+  "detail": {
+    "title": "Invoice Details",
+    "client": "Client",
+    "unit": "Unit",
+    "rate": "Rate per day",
+    "duration": "Duration",
+    "days": "{{count}} days",
+    "amount": "Total",
+    "due": "Due date",
+    "booking": "Booking code",
+    "download": "Download PDF",
+    "downloadStub": "PDF export is not available yet"
+  }
+}

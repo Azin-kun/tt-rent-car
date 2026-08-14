@@ -1,0 +1,48 @@
+{
+  "searchPlaceholder": "Cari nama, email, atau telepon",
+  "count": "{{count}} klien",
+  "empty": "Tidak ada klien yang cocok",
+  "emptyHint": "Ubah kata kunci pencarian.",
+  "addClient": "Tambah Klien",
+  "points": "{{count}} poin",
+  "detail": {
+    "title": "Detail Klien",
+    "contact": "Kontak",
+    "email": "Email",
+    "phone": "Telepon",
+    "address": "Alamat",
+    "documents": "Dokumen",
+    "points": "Poin",
+    "history": "Riwayat Booking",
+    "historyEmpty": "Belum ada booking",
+    "historyCount": "{{count}} booking"
+  },
+  "form": {
+    "addTitle": "Klien Baru",
+    "editTitle": "Ubah Klien",
+    "name": "Nama lengkap",
+    "email": "Email",
+    "phone": "Telepon",
+    "address": "Alamat",
+    "submit": "Simpan Klien",
+    "created": "{{name}} tersimpan",
+    "updated": "{{name}} diperbarui",
+    "deleted": "{{name}} dihapus",
+    "documents": "Dokumen legalitas",
+    "addDocument": "Tambah dokumen",
+    "removeDocument": "Hapus dokumen",
+    "documentsHint": "Minimal satu dokumen identitas penyewa."
+  },
+  "validation": {
+    "nameRequired": "Nama wajib diisi",
+    "emailInvalid": "Format email tidak valid",
+    "phoneRequired": "Nomor telepon wajib diisi",
+    "addressRequired": "Alamat wajib diisi",
+    "documentsRequired": "Tambahkan minimal satu dokumen",
+    "documentNumberRequired": "Nomor dokumen wajib diisi"
+  },
+  "deleteConfirm": {
+    "title": "Hapus Klien",
+    "warning": "Riwayat booking klien ini tetap tersimpan."
+  }
+}

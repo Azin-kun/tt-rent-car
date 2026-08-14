@@ -1,0 +1,50 @@
+{
+  "searchPlaceholder": "Search name or phone",
+  "count": "{{count}} drivers",
+  "empty": "No drivers match",
+  "emptyHint": "Change the search term or status filter.",
+  "all": "All",
+  "detail": {
+    "title": "Driver Details",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "workHours": "Work Hours",
+    "performance": "Performance",
+    "hoursValue": "{{count}} h",
+    "ratingValue": "{{value}} / 5",
+    "schedule": "Schedule",
+    "scheduleEmpty": "Nothing scheduled",
+    "message": "Send Message"
+  },
+  "addDriver": "Add Driver",
+  "editDriver": "Edit Driver",
+  "form": {
+    "addTitle": "New Driver",
+    "editTitle": "Edit Driver",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "status": "Status",
+    "workHours": "Work hours",
+    "performance": "Performance (0–5)",
+    "submit": "Save Driver",
+    "created": "{{name}} saved",
+    "updated": "{{name}} updated",
+    "deleted": "{{name}} deleted"
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "emailInvalid": "Invalid email format",
+    "phoneRequired": "Phone number is required",
+    "addressRequired": "Address is required",
+    "hoursMin": "Work hours cannot be negative",
+    "performanceRange": "Performance must be 0 to 5"
+  },
+  "deleteConfirm": {
+    "title": "Delete Driver",
+    "warning": "Recorded schedules stay intact."
+  }
+}

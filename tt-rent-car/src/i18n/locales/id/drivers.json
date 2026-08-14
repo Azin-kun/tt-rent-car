@@ -1,0 +1,50 @@
+{
+  "searchPlaceholder": "Cari nama atau telepon",
+  "count": "{{count}} sopir",
+  "empty": "Tidak ada sopir yang cocok",
+  "emptyHint": "Ubah kata kunci atau saringan status.",
+  "all": "Semua",
+  "detail": {
+    "title": "Detail Sopir",
+    "contact": "Kontak",
+    "email": "Email",
+    "phone": "Telepon",
+    "address": "Alamat",
+    "workHours": "Jam Kerja",
+    "performance": "Performa",
+    "hoursValue": "{{count}} jam",
+    "ratingValue": "{{value}} / 5",
+    "schedule": "Jadwal",
+    "scheduleEmpty": "Belum ada jadwal",
+    "message": "Kirim Pesan"
+  },
+  "addDriver": "Tambah Sopir",
+  "editDriver": "Ubah Sopir",
+  "form": {
+    "addTitle": "Sopir Baru",
+    "editTitle": "Ubah Sopir",
+    "name": "Nama lengkap",
+    "email": "Email",
+    "phone": "Telepon",
+    "address": "Alamat",
+    "status": "Status",
+    "workHours": "Jam kerja",
+    "performance": "Performa (0–5)",
+    "submit": "Simpan Sopir",
+    "created": "{{name}} tersimpan",
+    "updated": "{{name}} diperbarui",
+    "deleted": "{{name}} dihapus"
+  },
+  "validation": {
+    "nameRequired": "Nama wajib diisi",
+    "emailInvalid": "Format email tidak valid",
+    "phoneRequired": "Nomor telepon wajib diisi",
+    "addressRequired": "Alamat wajib diisi",
+    "hoursMin": "Jam kerja tidak boleh negatif",
+    "performanceRange": "Performa antara 0 dan 5"
+  },
+  "deleteConfirm": {
+    "title": "Hapus Sopir",
+    "warning": "Jadwal yang sudah tercatat tetap tersimpan."
+  }
+}

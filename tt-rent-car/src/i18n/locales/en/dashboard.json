@@ -1,0 +1,52 @@
+{
+  "greeting": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "kpi": {
+    "revenue": "Revenue",
+    "newBookings": "New Bookings",
+    "rentedUnits": "Rented Units",
+    "availableUnits": "Available Units",
+    "fromLastMonth": "from last month",
+    "unitSuffix": "units"
+  },
+  "section": {
+    "earnings": "Earnings Summary",
+    "rentStatus": "Rent Status",
+    "bookingsOverview": "Bookings Overview",
+    "availability": "Check Availability",
+    "carTypes": "Car Types",
+    "recentBookings": "Recent Bookings",
+    "reminders": "Reminders",
+    "activity": "Recent Activity"
+  },
+  "period": {
+    "months3": "3 months",
+    "months6": "6 months",
+    "months8": "8 months",
+    "months12": "12 months"
+  },
+  "availability": {
+    "carType": "Car type",
+    "anyType": "All types",
+    "date": "Date",
+    "time": "Time",
+    "result": "{{count}} units available",
+    "resultEmpty": "No units available",
+    "resultHint": "Out of {{total}} units of this type"
+  },
+  "carTypes": {
+    "share": "Fleet share"
+  },
+  "bookingsOverview": {
+    "busiest": "Busiest month"
+  },
+  "activity": {
+    "empty": "No activity today yet"
+  },
+  "reminders": {
+    "empty": "No reminders"
+  }
+}

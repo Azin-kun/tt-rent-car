@@ -1,0 +1,31 @@
+{
+  "searchPlaceholder": "Cari kode invoice, klien, atau unit",
+  "count": "{{count}} invoice",
+  "empty": "Tidak ada invoice yang cocok",
+  "emptyHint": "Ubah kata kunci atau saringan status.",
+  "all": "Semua",
+  "createInvoice": "Buat Invoice",
+  "kpi": {
+    "completed": "Selesai",
+    "awaiting": "Menunggu",
+    "overdue": "Terlambat",
+    "invoiceCount": "{{count}} invoice"
+  },
+  "row": {
+    "rate": "{{rate}} × {{days}} hari",
+    "due": "Jatuh tempo {{date}}"
+  },
+  "detail": {
+    "title": "Detail Invoice",
+    "client": "Klien",
+    "unit": "Unit",
+    "rate": "Tarif per hari",
+    "duration": "Durasi",
+    "days": "{{count}} hari",
+    "amount": "Total",
+    "due": "Jatuh tempo",
+    "booking": "Kode booking",
+    "download": "Unduh PDF",
+    "downloadStub": "Ekspor PDF belum tersedia"
+  }
+}

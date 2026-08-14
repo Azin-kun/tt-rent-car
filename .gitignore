@@ -1,0 +1,30 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+dist-ssr/
+dev-dist/
+*.local
+
+# Mockup referensi desain milik pihak ketiga — sengaja tidak ikut repo publik.
+Reference/
+
+# Cache alat bantu
+.impeccable/
+
+# Berkas OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variabel lingkungan
+.env
+.env.*
+!.env.example

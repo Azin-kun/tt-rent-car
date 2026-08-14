@@ -1,0 +1,16 @@
+{
+  "dashboard": "Beranda",
+  "bookings": "Booking",
+  "units": "Unit",
+  "unitDetails": "Detail Unit",
+  "calendar": "Kalender",
+  "more": "Lainnya",
+  "clients": "Klien",
+  "drivers": "Sopir",
+  "financials": "Keuangan",
+  "payments": "Pembayaran",
+  "expenses": "Pengeluaran",
+  "tracking": "Pelacakan",
+  "messages": "Pesan",
+  "settings": "Pengaturan"
+}

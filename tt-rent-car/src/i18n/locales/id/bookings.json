@@ -1,0 +1,70 @@
+{
+  "searchPlaceholder": "Cari kode, klien, atau unit",
+  "count": "{{count}} booking",
+  "empty": "Tidak ada booking yang cocok",
+  "emptyHint": "Ubah kata kunci atau atur ulang filter.",
+  "addBooking": "Tambah Booking",
+  "kpi": {
+    "upcoming": "Akan Datang",
+    "pending": "Menunggu Bayar",
+    "cancelled": "Dibatalkan",
+    "completed": "Selesai"
+  },
+  "chart": {
+    "title": "Kembali vs Batal"
+  },
+  "filter": {
+    "title": "Filter Booking",
+    "type": "Tipe mobil",
+    "payment": "Status pembayaran",
+    "sort": "Urutkan",
+    "reset": "Atur ulang",
+    "apply": "Terapkan",
+    "all": "Semua"
+  },
+  "sort": {
+    "newest": "Terbaru",
+    "oldest": "Terlama",
+    "amountDesc": "Nilai tertinggi",
+    "amountAsc": "Nilai terendah"
+  },
+  "form": {
+    "title": "Booking Baru",
+    "client": "Klien",
+    "unit": "Unit",
+    "startDate": "Tanggal mulai",
+    "days": "Durasi (hari)",
+    "driver": "Sopir",
+    "noDriver": "Tanpa sopir (lepas kunci)",
+    "total": "Total biaya",
+    "totalHint": "{{price}} × {{days}} hari",
+    "submit": "Simpan Booking",
+    "created": "Booking {{code}} tersimpan",
+    "selectClient": "Pilih klien",
+    "selectUnit": "Pilih unit",
+    "pickupTime": "Jam serah"
+  },
+  "validation": {
+    "clientRequired": "Pilih klien terlebih dahulu",
+    "unitRequired": "Pilih unit terlebih dahulu",
+    "dateRequired": "Tanggal mulai wajib diisi",
+    "daysMin": "Durasi minimal 1 hari",
+    "daysMax": "Durasi maksimal 60 hari",
+    "timeRequired": "Jam serah wajib diisi"
+  },
+  "detail": {
+    "title": "Detail Booking",
+    "client": "Klien",
+    "unit": "Unit",
+    "driver": "Sopir",
+    "period": "Periode",
+    "duration": "Durasi",
+    "amount": "Nilai",
+    "bookedOn": "Dipesan",
+    "markPaid": "Tandai Lunas",
+    "cancelBooking": "Batalkan Booking",
+    "paidToast": "{{code}} ditandai lunas",
+    "cancelledToast": "{{code}} dibatalkan",
+    "days": "{{count}} hari"
+  }
+}

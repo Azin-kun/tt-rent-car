@@ -1,0 +1,162 @@
+{
+  "app": {
+    "name": "TT Rent Car",
+    "tagline": "Car rental management"
+  },
+  "action": {
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "viewAll": "View all",
+    "loadMore": "Load more",
+    "back": "Back",
+    "check": "Check",
+    "select": "Select",
+    "sendMessage": "Send Message",
+    "download": "Download",
+    "logout": "Log out"
+  },
+  "state": {
+    "loading": "Loading…",
+    "empty": "No data yet",
+    "emptyHint": "Records will appear here once added.",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "offline": "No internet connection"
+  },
+  "status": {
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "maintenance": "Maintenance",
+    "upcoming": "Upcoming",
+    "ongoing": "Ongoing",
+    "returned": "Returned",
+    "cancelled": "Cancelled",
+    "paid": "Paid",
+    "pending": "Pending",
+    "overdue": "Overdue",
+    "completed": "Completed",
+    "awaiting": "Awaiting",
+    "onDuty": "On Duty",
+    "sickLeave": "Sick Leave",
+    "halfDayLeave": "Half-Day Leave",
+    "off": "Off",
+    "onTrip": "On Trip"
+  },
+  "unit": {
+    "perDay": "/day",
+    "seats": "{{count}} seats",
+    "stock": "{{count}} units",
+    "type": {
+      "sedan": "Sedan",
+      "suv": "SUV",
+      "hatchback": "Hatchback",
+      "mpv": "MPV",
+      "pickup": "Pickup"
+    },
+    "transmission": {
+      "automatic": "Automatic",
+      "manual": "Manual"
+    },
+    "fuel": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "hybrid": "Hybrid",
+      "electric": "Electric"
+    },
+    "spec": {
+      "transmission": "Transmission",
+      "capacity": "Capacity",
+      "range": "Range",
+      "fuel": "Fuel",
+      "topSpeed": "Top speed",
+      "acceleration": "Acceleration",
+      "plate": "Plate number"
+    },
+    "measure": {
+      "km": "{{value}} km",
+      "kmh": "{{value}} km/h",
+      "accel": "{{value}} s (0–100)"
+    },
+    "about": {
+      "sedan": "A comfortable sedan for city and intercity trips, with a quiet cabin and good fuel economy.",
+      "suv": "A capable SUV with high ground clearance, suited to steep roads and family journeys.",
+      "hatchback": "A compact car that stays nimble in traffic and fits into tight parking spaces.",
+      "mpv": "A roomy seven-seat MPV, the default choice for families and group transfers.",
+      "pickup": "A rugged pickup with an open bed, dependable for cargo and rough terrain."
+    },
+    "feature": {
+      "ac": "Air conditioning",
+      "bluetooth": "Bluetooth connectivity",
+      "usbCharging": "USB charging ports",
+      "powerWindows": "Power windows and central lock",
+      "backupCamera": "Backup camera",
+      "keylessEntry": "Keyless entry",
+      "audioSystem": "Audio system",
+      "cruiseControl": "Cruise control",
+      "spaciousTrunk": "Spacious trunk",
+      "safetyPackage": "Safety package (lane departure warning, automatic emergency braking)"
+    }
+  },
+  "document": {
+    "ktp": "ID card",
+    "sim": "Driving licence",
+    "other": "Other document",
+    "passport": "Passport",
+    "number": "Document number",
+    "select": "Document type"
+  },
+  "expense": {
+    "category": {
+      "maintenance": "Vehicle Maintenance",
+      "salary": "Staff Salaries",
+      "fuel": "Fuel",
+      "insurance": "Insurance",
+      "supplies": "Office Supplies",
+      "marketing": "Marketing"
+    },
+    "title": {
+      "oilChange": "Oil change",
+      "tireReplacement": "Tire replacement",
+      "periodicService": "Periodic service",
+      "brakeRepair": "Brake repair",
+      "driverSalary": "Driver salary",
+      "staffSalary": "Office staff salary",
+      "fuelPurchase": "Fuel purchase",
+      "tollAndParking": "Tolls and parking",
+      "insurancePremium": "Insurance premium",
+      "roadTax": "Road tax",
+      "officeSupplies": "Office stationery",
+      "cleaningSupplies": "Cleaning supplies",
+      "softwareSubscription": "Software subscription",
+      "onlineAds": "Online ads",
+      "printedBrochure": "Printed brochures"
+    }
+  },
+  "reminder": {
+    "maintenance": "Scheduled service for {{unit}}",
+    "return": "Unit return for {{unit}}",
+    "payment": "Invoice due for {{unit}}",
+    "inspection": "Periodic inspection for {{unit}}"
+  },
+  "activity": {
+    "bookingCompleted": "{{client}} completed a booking for {{unit}}",
+    "paymentPending": "{{client}}'s payment for {{unit}} is pending",
+    "rentalStarted": "{{client}} started a rental for {{unit}}",
+    "unitReturned": "{{client}} returned {{unit}}"
+  },
+  "time": {
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "lang": {
+    "label": "Language",
+    "id": "Indonesia",
+    "en": "English"
+  }
+}
