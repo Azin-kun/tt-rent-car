@@ -198,7 +198,13 @@ menampilkan data klien yang dibuka sebelumnya.
 Validasi email: pakai `z.string().refine(regex, pesan)`, **bukan** `.email()` —
 API-nya berubah antar versi zod dan `.email()` sudah usang di v4.
 
-Unggah gambar lewat `compressImage()` di `@/lib/image` — **jangan** simpan berkas mentah.
+Kamera langsung: `<input type="file" accept="image/*" capture="environment">`. Di HP membuka
+kamera belakang; di desktop atribut itu diabaikan dan jatuh ke pemilih berkas, jadi sediakan
+tombol galeri terpisah. Tidak perlu `getUserMedia` — izin dan pratinjaunya diurus sistem.
+
+Unggah gambar lewat `compressImage(file, maxEdge)` di `@/lib/image` — **jangan** simpan berkas mentah.
+Ukuran: `PHOTO_MAX_EDGE` 900px untuk foto unit, `DOCUMENT_MAX_EDGE` 1400px untuk dokumen
+(NIK dan nomor SIM harus tetap terbaca saat diperbesar).
 localStorage cuma ~5 MB; satu foto kamera sudah cukup untuk memenuhinya. Bungkus juga
 pemanggilan `repo.*.add/update` dengan try/catch supaya kuota penuh muncul sebagai toast,
 bukan kegagalan diam-diam.
@@ -316,8 +322,8 @@ Sudah terpasang. Sumber daftar item: `src/app/nav.ts` (`TAB_ITEMS`, `MORE_ITEMS`
 baru di situ, bukan di komponennya.
 
 ```
-Bottom nav 5: Beranda · Booking · Unit · Kalender · Lainnya
-More sheet:   Klien · Sopir · Pembayaran · Pengeluaran · Pelacakan · Pesan · Pengaturan · Keluar
+Bottom nav 5: Beranda · Booking · Klien · Kalender · Lainnya
+More sheet:   Unit · Sopir · Pembayaran · Pengeluaran · Pelacakan · Pesan · Pengaturan · Keluar
 Route:        / /bookings /units /units/:id /calendar /clients /drivers
               /payments /expenses /tracking /messages /settings /dev /login
 Tabel desktop → kartu bertumpuk. Filter → bottom sheet. Tambah → FAB. Pagination → infinite scroll.
@@ -359,7 +365,7 @@ Semua path relatif ke `tt-rent-car/`. ✓ = sudah ada, ○ = belum dibuat.
 | Komponen UI (barrel `index.ts`) | `src/components/ui/` | ✓ 13 komponen |
 | Halaman verifikasi design system | `src/features/dev/KitchenSink.tsx` | ✓ pindah ke `/dev` di Fase 2 |
 | Konfigurasi Vite + PWA + cache tile OSM | `vite.config.ts` | ✓ |
-| Ikon PWA (sumber SVG + PNG hasil render) | `public/icons/` | ✓ |
+| Ikon PWA + logo (turunan dari `logo.jpeg`) | `public/icons/` | ✓ |
 | Format uang/tanggal (+ `useFormat`) | `src/lib/format.ts` | ✓ |
 | Akses data (satu-satunya) | `src/data/repo.ts` | ✓ |
 | Seed data + `SEED_VERSION` | `src/data/seed/` | ✓ |
@@ -380,11 +386,17 @@ Semua path relatif ke `tt-rent-car/`. ✓ = sudah ada, ○ = belum dibuat.
 | Layar Settings | `src/features/settings/index.tsx` | ✓ |
 | Preferensi (notifikasi) | `src/data/store/prefs.ts` | ✓ terpisah dari `resetAll` |
 
-Regenerasi ikon PWA setelah mengubah SVG (butuh ImageMagick, sudah terpasang):
+Sumber logo: **`logo.jpeg` di akar repo** (2048×2048, artwork di tengah dengan margin putih besar).
+Semua ikon diturunkan darinya. Regenerasi setelah logo diganti (butuh ImageMagick):
 
 ```bash
-cd public/icons && magick -background none icon.svg -resize 192x192 -depth 8 -strip icon-192.png && magick -background none icon.svg -resize 512x512 -depth 8 -strip icon-512.png && magick -background none icon-maskable.svg -resize 512x512 -depth 8 -strip icon-maskable-512.png && magick -background none icon.svg -resize 180x180 -depth 8 -strip apple-touch-icon.png
+cd tt-rent-car/public/icons && magick ../../../logo.jpeg -fuzz 8% -trim +repage /tmp/l.png && magick /tmp/l.png -resize 900x -colors 48 -strip logo.png && magick /tmp/l.png -resize 161x161 -background white -gravity center -extent 192x192 -colors 64 -strip icon-192.png && magick /tmp/l.png -resize 430x430 -background white -gravity center -extent 512x512 -colors 64 -strip icon-512.png && magick /tmp/l.png -resize 320x320 -background white -gravity center -extent 512x512 -colors 64 -strip icon-maskable-512.png && magick /tmp/l.png -resize 150x150 -background white -gravity center -extent 180x180 -colors 64 -strip apple-touch-icon.png && magick /tmp/l.png -resize 56x56 -background white -gravity center -extent 64x64 -strip favicon.png
 ```
+
+**Logo wajib di atas putih, jangan dibuat transparan.** Bidang putihnya menanggung bentuk
+bodi mobil; begitu dijadikan transparan lalu ditaruh di atas maroon, huruf T maroon lenyap
+dan logonya hancur. Di layar login logo dibingkai kartu putih, bukan ditempel langsung.
+Maskable memakai skala 62% supaya artwork tetap di dalam zona aman.
 
 ---
 
@@ -416,6 +428,7 @@ Sudah diputuskan pengguna. **Jangan tanya ulang, jangan ubah tanpa diminta.**
 | 10 | Tautan atribusi "Leaflet" tingginya 14px, di bawah ambang target sentuh | Nol praktis | Diterima. Itu tautan teks sebaris dan WCAG 2.5.8 mengecualikan target sebaris; kreditnya juga wajib menurut lisensi OSM. Wadah atribusinya sendiri sudah dinaikkan ke 30px |
 | 9 | Delta KPI pendapatan bisa terlihat ekstrem (ratusan persen) | Kosmetik — angkanya benar | Diterima. Armada punya rentang harga 10× (Ayla Rp 250 rb sampai Alphard Rp 2,5 jt), jadi satu sewa mewah menggeser pendapatan bulanan. Durasi sudah diikat kelas harga; sisanya ayunan wajar untuk rental kecil |
 | 8 | Recharts berat (~450 KB). Sekarang menumpang di bongkah `/dev`; begitu Dashboard memakai chart, ia pindah ke bongkah bersama | Bongkah awal tetap 283 KB, tapi route ber-chart akan menarik ~450 KB saat pertama dibuka | Diterima — route sudah dipecah malas. Kalau terasa lambat di Fase 13, pertimbangkan pustaka chart yang lebih ringan atau impor per-modul |
+| 11 | **Foto KTP/SIM/paspor tersimpan polos di localStorage** | Privasi — data identitas sensitif terbaca siapa pun yang pegang perangkat, atau lewat satu celah XSS | Terbuka, **wajib dibereskan sebelum produksi.** Butuh penyimpanan terenkripsi di server + kontrol akses. Sekarang ditandai di UI ("Foto disimpan di perangkat ini saja") dan di tipe `ClientDocument` |
 | 7 | Tanggal seed berjangkar ke hari pertama dijalankan; setelah ada mutasi, koleksi tersimpan dan tanggalnya membeku | Data terlihat makin basi kalau app dipakai berminggu-minggu tanpa reset | Diterima untuk MVP — `repo.resetAll()` menyegarkan kapan saja |
 
 ---
@@ -426,6 +439,8 @@ Tambah satu baris per sesi. Yang terbaru di atas. Ringkas.
 
 | Tanggal | Dikerjakan | Fase setelahnya |
 |---|---|---|
+| 2026-08-15 | Navigasi: **Klien naik ke tab utama, Unit turun ke sheet Lainnya**. Form booking: pilih klien lewat **pencarian**, bukan dropdown; nihil hasil memunculkan tombol tambah klien yang membuka form di tempat tanpa kehilangan isian booking. Logo diganti pakai `logo.jpeg` — semua ikon PWA diturunkan darinya | — |
+| 2026-08-14 | Pasca-MVP: **kamera langsung untuk foto dokumen klien** — `capture="environment"`, tombol galeri terpisah, dikecilkan ke 1400px agar NIK tetap terbaca. Foto tampil di sheet detail klien. Repo git disiapkan: `git init`, `.gitignore` (Reference dikecualikan), README publik, commit awal 171 berkas | — |
 | 2026-08-14 | Pasca-MVP: **form unggah foto unit** — maks 4 foto, dikecilkan ke 900px JPEG lewat `lib/image.ts`, bisa diurutkan dan dihapus, kuota localStorage dijaga try/catch. Foto internet **tidak jadi diambil** (keputusan pengguna, alasan lisensi) | — |
 | 2026-08-14 | Pasca-MVP: form tambah/ubah **Unit** dan **Sopir**. Model `ClientDocument` diperluas — jenis `passport` dan **nomor dokumen** wajib; form klien punya baris dokumen dinamis, minimal satu. Nama pemilik dikoreksi jadi **Tampa Taruno**, store auth diberi `migrate` supaya sesi lama ikut tersegarkan tanpa logout | — |
 | 2026-08-14 | **Fase 13 selesai — MVP rampung.** Audit aksesibilitas 14 route (ID dan EN) bersih. Sparkline ditulis ulang sebagai SVG sehingga Payments tidak lagi menarik Recharts. Halaman `/dev` dikeluarkan dari build produksi. `PagePlaceholder` dihapus. Ikon login varian terang. Target sentuh kontrol Leaflet diperbaiki. **Offline produksi terbukti**: server dimatikan, deep link tetap termuat penuh | — |

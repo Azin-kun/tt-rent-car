@@ -69,6 +69,14 @@ export interface ClientDocument {
   type: DocumentType;
   /** Nomor dokumen. Rental wajib mencatatnya sebagai jaminan legalitas penyewa. */
   number: string;
+  /**
+   * Foto dokumen sebagai data URI JPEG, opsional.
+   *
+   * PERHATIAN: ini data identitas sensitif dan tersimpan polos di localStorage.
+   * Cukup untuk demo; sebelum dipakai sungguhan pindahkan ke penyimpanan
+   * terenkripsi di sisi server.
+   */
+  photo?: string;
 }
 
 export interface Client {

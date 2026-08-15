@@ -65,6 +65,21 @@ Referensi itu **desktop web admin**. Blueprint ini menerjemahkan setiap layarnya
 | Cool Slate Gray | `#6D6D6D` | Muted — teks sekunder, ikon nonaktif |
 | Optical White | `#FFFFFF` | Surface — kartu, sheet, app bar |
 
+### 3.1b Logo
+
+Sumber: `logo.jpeg` di akar repo — siluet mobil dengan monogram TT.
+Warna terukur dari artwork: maroon `#6B0D0D`, emas `#CCB585`, navy `#222E43`, aksen merah `#D7414C`.
+
+Emas dan maroon logo praktis sama dengan palet aplikasi. **Navy `#222E43` adalah warna yang
+tidak ada di sistem** — palet aplikasi memakai Graphite Black `#1A1A1A` yang netral murni.
+Perbedaannya dibiarkan: palet lima warna itu spesifikasi awal dan sudah dipakai di seluruh
+badge, chart, dan teks. Menukar graphite jadi navy akan merambat ke semua layar dan
+mengubah hasil validasi seri chart yang sudah lolos.
+
+Logo **selalu tampil di atas putih.** Bidang putih di dalamnya menanggung bentuk bodi mobil;
+kalau dibuat transparan lalu ditaruh di atas maroon, huruf T maroon lenyap. Di layar login
+logo dibingkai kartu putih.
+
 ### 3.2 Ramp turunan
 
 5 warna tidak cukup untuk surface, border, hover, disabled, dan seri chart. Ramp ini diturunkan dari warna inti — nilai base ditandai `←`.
@@ -359,8 +374,12 @@ memang tidak diterjemahkan.
 
 Referensi punya sidebar 9 item + top bar. Di mobile:
 
-- **Bottom nav 5 tab:** Dashboard · Bookings · Units · Calendar · More
-- **More** buka bottom sheet: Clients, Drivers, Payments, Expenses, Tracking, Messages, Settings, Logout
+- **Bottom nav 5 tab:** Beranda · Booking · **Klien** · Kalender · Lainnya
+- **Lainnya** buka bottom sheet: **Unit**, Sopir, Pembayaran, Pengeluaran, Pelacakan, Pesan, Pengaturan, Keluar
+
+Klien menempati tab utama, unit dipindah ke sheet: alur harian rental berputar di sekitar
+penyewa — mendaftarkan, mencari, mengecek riwayatnya — sedangkan data unit relatif jarang
+disentuh setelah armada terdaftar.
 - **App bar** tinggi 56px: judul kiri; kanan ikon search, notifikasi (dot), avatar
 - **Tabel desktop → kartu bertumpuk.** Tiap baris jadi kartu: identitas kiri, nilai kanan, badge status, tap masuk detail. Tidak ada scroll horizontal.
 - **Filter/sort → bottom sheet**, bukan dropdown inline
@@ -391,6 +410,16 @@ Mobile, urutan vertikal:
 5. List `BookingRow`: kode + kedua badge di baris atas · klien · unit · rentang tanggal + nominal
 6. Tap baris → sheet Detail Booking dengan aksi **Tandai Lunas** dan **Batalkan Booking**
 7. FAB "Tambah Booking" → form sheet tervalidasi
+
+Pemilihan klien di form booking pakai **pencarian**, bukan dropdown: daftar klien tumbuh
+terus, dan menggulir puluhan nama di dalam `<select>` tidak masuk akal. Ketik nama, email,
+atau telepon; hasil muncul maksimal 6 baris. Setelah dipilih, klien tampil sebagai kartu
+dengan tombol ganti.
+
+Kalau pencarian nihil, muncul tombol **Tambah Klien Baru** yang membuka form klien
+langsung di tempat. Isian booking tidak hilang — sheet booking hanya disembunyikan
+(`open={open && !clientFormOpen}`), komponennya tetap di pohon React. Klien yang baru
+tersimpan otomatis terpilih lewat callback `onCreated`.
 
 Status booking baru **dihitung dari tanggal**, tidak dipilih pengguna — aturan yang sama dengan seed.
 Nominal dihitung dari `unit.pricePerDay × durasi`, tidak diketik manual.
@@ -453,6 +482,16 @@ Garis aksen kiri berwarna (rencana awal) **dibuang**: tiap baris sudah punya pil
 
 Rental tidak boleh menyerahkan unit tanpa identitas penyewa tercatat, jadi validasinya
 di tingkat skema, bukan sekadar anjuran di UI.
+
+Tiap dokumen bisa dilampiri **foto**, diambil langsung dari kamera (`capture="environment"`
+membuka kamera belakang di HP) atau dipilih dari galeri. Foto dokumen dikecilkan ke 1400px,
+lebih longgar daripada foto unit yang 900px — NIK dan nomor SIM harus tetap terbaca saat
+diperbesar.
+
+⚠️ **Foto dokumen adalah data identitas sensitif** dan saat ini tersimpan polos sebagai
+data URI di `localStorage`. Siapa pun yang memegang perangkat, atau satu celah XSS, bisa
+membacanya. Cukup untuk demo; sebelum dipakai sungguhan wajib pindah ke penyimpanan
+terenkripsi di sisi server dengan kontrol akses.
 
 ### 6.7 Drivers
 1. Search + chip filter status

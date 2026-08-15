@@ -8,9 +8,18 @@ export function AuthLayout() {
   return (
     <div className="flex min-h-dvh flex-col bg-maroon-700">
       <div className="safe-t gutter-lg flex flex-1 flex-col justify-end pb-8 pt-12">
-        {/* Varian tanpa latar maroon — ikon PWA biasa punya kotak maroon sendiri
-            dan hilang di atas latar maroon layar ini. */}
-        <img src="/icons/icon-mark.svg" alt="" aria-hidden="true" className="mb-5 size-14" />
+        {/* Logo dibingkai kartu putih: bidang putihnya menanggung bentuk mobil,
+            dan huruf T maroon akan lenyap kalau ditaruh langsung di atas maroon. */}
+        <div className="mb-5 inline-flex w-fit rounded-lg bg-white px-3 py-2 shadow-md">
+          <img
+            src="/icons/logo.png"
+            alt=""
+            aria-hidden="true"
+            width={900}
+            height={476}
+            className="h-12 w-auto"
+          />
+        </div>
         <p className="text-caption uppercase text-gold-300">Car Rental Management</p>
         <p className="mt-1 text-display text-white">TT Rent Car</p>
       </div>

@@ -10,7 +10,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png'],
+      includeAssets: ['icons/favicon.png', 'icons/apple-touch-icon.png', 'icons/logo.png'],
       manifest: {
         name: 'TT Rent Car',
         short_name: 'TT Rent',
@@ -31,7 +31,6 @@ export default defineConfig({
             type: 'image/png',
             purpose: 'maskable',
           },
-          { src: '/icons/icon.svg', sizes: 'any', type: 'image/svg+xml' },
         ],
       },
       workbox: {

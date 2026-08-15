@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
@@ -8,6 +8,8 @@ import { Button, Input, Select, Sheet, useToast } from '@/components/ui';
 import { repo } from '@/data/repo';
 import { useFormat } from '@/lib/format';
 import type { Booking, BookingStatus } from '@/types';
+import { ClientFormSheet } from '@/features/clients/ClientFormSheet';
+import { ClientSearchField } from './ClientSearchField';
 
 export interface BookingFormSheetProps {
   open: boolean;
@@ -39,7 +41,6 @@ export function BookingFormSheet({ open, onClose }: BookingFormSheetProps) {
   const f = useFormat();
   const toast = useToast();
 
-  const clients = repo.clients.useAll();
   const units = repo.units.useAll();
   const drivers = repo.drivers.useAll();
   const bookings = repo.bookings.useAll();
@@ -68,6 +69,7 @@ export function BookingFormSheet({ open, onClose }: BookingFormSheetProps) {
     register,
     handleSubmit,
     watch,
+    setValue,
     reset,
     formState: { errors, isSubmitting },
   } = useForm<FormValues>({
@@ -82,6 +84,7 @@ export function BookingFormSheet({ open, onClose }: BookingFormSheetProps) {
     },
   });
 
+  const [clientFormOpen, setClientFormOpen] = useState(false);
   const unitId = watch('unitId');
   const days = Number(watch('days')) || 0;
   const selectedUnit = units.find((unit) => unit.id === unitId);
@@ -117,8 +120,12 @@ export function BookingFormSheet({ open, onClose }: BookingFormSheetProps) {
   });
 
   return (
+    <>
+    {/* Sheet booking ditutup sementara saat form klien terbuka: dua sheet
+        bertumpuk membuat Esc dan ketuk-latar mengenai yang salah. Isian booking
+        tetap utuh karena komponennya tidak dilepas dari pohon. */}
     <Sheet
-      open={open}
+      open={open && !clientFormOpen}
       onClose={onClose}
       title={t('bookings:form.title')}
       snapPoints={[80, 95]}
@@ -139,12 +146,11 @@ export function BookingFormSheet({ open, onClose }: BookingFormSheetProps) {
           control={control}
           name="clientId"
           render={({ field }) => (
-            <Select
-              {...field}
-              label={t('bookings:form.client')}
-              placeholder={t('bookings:form.selectClient')}
+            <ClientSearchField
+              value={field.value}
+              onChange={field.onChange}
+              onAddNew={() => setClientFormOpen(true)}
               error={errors.clientId?.message}
-              options={clients.map((client) => ({ value: client.id, label: client.name }))}
             />
           )}
         />
@@ -220,5 +226,12 @@ export function BookingFormSheet({ open, onClose }: BookingFormSheetProps) {
         )}
       </form>
     </Sheet>
+
+    <ClientFormSheet
+      open={clientFormOpen}
+      onClose={() => setClientFormOpen(false)}
+      onCreated={(client) => setValue('clientId', client.id, { shouldValidate: true })}
+    />
+    </>
   );
 }

@@ -42,7 +42,13 @@
     "created": "Booking {{code}} tersimpan",
     "selectClient": "Pilih klien",
     "selectUnit": "Pilih unit",
-    "pickupTime": "Jam serah"
+    "pickupTime": "Jam serah",
+    "searchClient": "Cari nama, email, atau telepon",
+    "clientNotFound": "Klien tidak ditemukan",
+    "clientNotFoundHint": "Belum terdaftar? Daftarkan sekarang tanpa kehilangan isian booking ini.",
+    "addNewClient": "Tambah Klien Baru",
+    "changeClient": "Ganti klien",
+    "clientResults": "{{count}} klien cocok"
   },
   "validation": {
     "clientRequired": "Pilih klien terlebih dahulu",

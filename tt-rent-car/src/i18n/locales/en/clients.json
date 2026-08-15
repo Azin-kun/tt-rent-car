@@ -31,7 +31,16 @@
     "documents": "Legal documents",
     "addDocument": "Add document",
     "removeDocument": "Remove document",
-    "documentsHint": "At least one identity document is required."
+    "documentsHint": "At least one identity document is required.",
+    "documentPhoto": "Document photo",
+    "takePhoto": "Take with camera",
+    "pickPhoto": "Pick from gallery",
+    "retakePhoto": "Replace photo",
+    "removeDocumentPhoto": "Remove document photo",
+    "photoOptional": "Optional. The photo stays on this device only.",
+    "photoInvalid": "Only image files can be uploaded",
+    "photoTooLarge": "File is too large, maximum {{size}}",
+    "photoOf": "{{type}} photo"
   },
   "validation": {
     "nameRequired": "Name is required",

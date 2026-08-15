@@ -42,7 +42,13 @@
     "created": "Booking {{code}} saved",
     "selectClient": "Select a client",
     "selectUnit": "Select a unit",
-    "pickupTime": "Pickup time"
+    "pickupTime": "Pickup time",
+    "searchClient": "Search name, email, or phone",
+    "clientNotFound": "No client found",
+    "clientNotFoundHint": "Not registered yet? Add them now without losing this booking draft.",
+    "addNewClient": "Add New Client",
+    "changeClient": "Change client",
+    "clientResults": "{{count}} clients matched"
   },
   "validation": {
     "clientRequired": "Pick a client first",

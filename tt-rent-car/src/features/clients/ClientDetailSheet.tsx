@@ -87,7 +87,17 @@ export function ClientDetailSheet({ client, onClose, onEdit }: ClientDetailSheet
                   key={document.id}
                   className="flex items-center gap-2.5 rounded-md border border-border bg-slate-50 px-2.5 py-2"
                 >
-                  <FileText size={15} className="shrink-0 text-muted" aria-hidden="true" />
+                  {document.photo ? (
+                    <img
+                      src={document.photo}
+                      alt={t('clients:form.photoOf', {
+                        type: t(`common:document.${document.type}`),
+                      })}
+                      className="h-12 w-16 shrink-0 rounded-sm border border-border object-cover"
+                    />
+                  ) : (
+                    <FileText size={15} className="shrink-0 text-muted" aria-hidden="true" />
+                  )}
                   <span className="shrink-0 text-body-sm text-muted">
                     {t(`common:document.${document.type}`)}
                   </span>

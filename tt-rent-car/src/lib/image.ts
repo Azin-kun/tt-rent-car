@@ -1,5 +1,12 @@
 /** Sisi terpanjang setelah dikecilkan. Cukup tajam untuk hero 375px pada layar 2x. */
-const MAX_EDGE = 900;
+export const PHOTO_MAX_EDGE = 900;
+
+/**
+ * Dokumen dikecilkan lebih longgar: NIK di KTP dan nomor SIM harus tetap terbaca
+ * saat diperbesar. 900px membuat angkanya pecah.
+ */
+export const DOCUMENT_MAX_EDGE = 1400;
+
 const JPEG_QUALITY = 0.72;
 
 /** Batas berkas mentah sebelum diproses. */
@@ -32,10 +39,10 @@ function loadImage(file: File): Promise<HTMLImageElement> {
  * Foto kamera 4 MB akan langsung memenuhinya, jadi pengecilan ini bukan
  * penghalusan — tanpa itu penyimpanan pasti jebol setelah beberapa unggahan.
  */
-export async function compressImage(file: File): Promise<string> {
+export async function compressImage(file: File, maxEdge = PHOTO_MAX_EDGE): Promise<string> {
   const image = await loadImage(file);
 
-  const scale = Math.min(1, MAX_EDGE / Math.max(image.width, image.height));
+  const scale = Math.min(1, maxEdge / Math.max(image.width, image.height));
   const width = Math.round(image.width * scale);
   const height = Math.round(image.height * scale);
 

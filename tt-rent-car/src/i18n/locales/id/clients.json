@@ -31,7 +31,16 @@
     "documents": "Dokumen legalitas",
     "addDocument": "Tambah dokumen",
     "removeDocument": "Hapus dokumen",
-    "documentsHint": "Minimal satu dokumen identitas penyewa."
+    "documentsHint": "Minimal satu dokumen identitas penyewa.",
+    "documentPhoto": "Foto dokumen",
+    "takePhoto": "Ambil dari kamera",
+    "pickPhoto": "Pilih dari galeri",
+    "retakePhoto": "Ganti foto",
+    "removeDocumentPhoto": "Hapus foto dokumen",
+    "photoOptional": "Opsional. Foto disimpan di perangkat ini saja.",
+    "photoInvalid": "Hanya berkas gambar yang bisa diunggah",
+    "photoTooLarge": "Berkas terlalu besar, maksimal {{size}}",
+    "photoOf": "Foto {{type}}"
   },
   "validation": {
     "nameRequired": "Nama wajib diisi",
